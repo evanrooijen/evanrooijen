@@ -11,11 +11,11 @@ Welcome to my GitHub profile! I'm a developer with a passion for creating innova
 
 ## My GitHub Stats
 
-![Elmer's GitHub stats](https://github-readme-stats.vercel.app/api?username=evanrooijen&show_icons=true&theme=radical)
+![Elmer's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=evanrooijen&show_icons=true&theme=radical)
 
 ## Top Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=evanrooijen&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=evanrooijen&layout=compact&theme=radical)
 
 ## Connect with Me
 
